@@ -4,5 +4,5 @@ project jalur penyebrangan pejalan kaki dilengkapi dengan lampu lalu linta khusu
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**Hardware:** Arduino
+**Hardware:** Arduino\
 **Software:** Arduino IDE, SimulIDE
