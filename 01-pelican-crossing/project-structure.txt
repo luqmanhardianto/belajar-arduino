@@ -1,0 +1,10 @@
+.
+├── 01-pelican-crossing
+│   ├── docs
+│   │   └── images
+│   ├── firmware
+│   └── README.md
+├── project-structure.txt
+└── README.md
+
+5 directories, 3 files
